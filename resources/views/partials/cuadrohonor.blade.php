@@ -41,7 +41,7 @@
 
             <div class="col-md-4">
                 <div class="mini-honor-card text-center">
-                    <img src="{{ asset('images/cuadro/cuarto.jpg') }}" alt="Cuarto Lugar">
+                    <img src="{{ asset('images/cuadro/cuarto.jpg') }}" alt="Cuarto Lugar" class="img-fluid">
                     <h5>Carlos Ruiz</h5>
                     <p>Promedio: 9.6</p>
                 </div>

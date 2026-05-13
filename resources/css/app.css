@@ -265,7 +265,7 @@ footer {
     transform: translateY(-10px);
 }
 
-/* Imágenes */
+/* Imágenes top */
 .honor-card img,
 .mini-honor-card img {
     width: 120px;
@@ -285,7 +285,37 @@ footer {
 /* Mini cards */
 .mini-honor-card {
     background: white;
-    padding: 20px;
+    padding: 25px 20px;
     border-radius: 15px;
     box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+    min-height: 280px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.mini-honor-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Imágenes mini */
+.mini-honor-card img {
+    display: block;
+}
+
+/* Texto */
+.mini-honor-card h5 {
+    font-weight: bold;
+    color: #0d3b66;
+    margin-top: 10px;
+    margin-bottom: 8px;
+}
+
+.mini-honor-card p {
+    color: #6c757d;
+    margin-bottom: 0;
+    font-size: 1rem;
 }
